@@ -14,6 +14,7 @@ env/
 # Build / IDE
 dist/
 build/
+.next/
 .idea/
 .vscode/
 *.log

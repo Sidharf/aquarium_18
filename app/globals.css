@@ -1,0 +1,39 @@
+/* Design System - Aquarium 18 */
+:root {
+  /* Primary */
+  --primary-1: #3EC6B6;
+  --primary-2: #8B6DFF;
+  
+  /* Accent */
+  --accent-1: #FF8A65;
+  --accent-2: #5DA9FF;
+  --accent-3: #4CD3A1;
+  
+  /* Neutral */
+  --border: #E6EAF0;
+  --surface: #FFFFFF;
+  --background: #F7F9FB;
+  --primary-text: #1F2933;
+  --secondary-text: #6B7280;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  background: var(--background);
+  color: var(--primary-text);
+  font-family: 'Inter', sans-serif;
+}
+
+#aquarium-canvas {
+  width: 100vw !important;
+  height: 100vh !important;
+  display: block;
+}
